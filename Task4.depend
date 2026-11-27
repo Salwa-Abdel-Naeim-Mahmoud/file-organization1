@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1795704006 source:c:\users\dockland\documents\.idea\file organization\task4\main.cpp
+	<iostream>
+	<string>
+	<fstream>
+	<vector>
+
